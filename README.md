@@ -1,4 +1,6 @@
-# vibe-stock
+# vibe-stock（已迁入 ThreeFish-AI/maxwell）
+
+> 本仓已归档（只读）。Skill 已搬到 [ThreeFish-AI/maxwell](https://github.com/ThreeFish-AI/maxwell) 的 [`skills/arsenal/vibe-stock/`](https://github.com/ThreeFish-AI/maxwell/tree/main/skills/arsenal/vibe-stock)，以后在那边维护，提交历史也带过去了；新 Issue/PR 请到 [maxwell](https://github.com/ThreeFish-AI/maxwell/issues)。怎么装看[新地址的 README](https://github.com/ThreeFish-AI/maxwell/blob/main/skills/arsenal/vibe-stock/README.md)；下面是归档前的说明，照里面的命令装到的是旧版。
 
 诊股 Skill：给一只 A 股 / 港股，产出带证据状态、分歧摘要与单向风险裁决的专业决策报告。机制蓝本取自开源项目 [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)（MIT，下称 DSA）并经精读提炼。
 
